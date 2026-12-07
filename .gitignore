@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+*.egg-info/
+
+# Pipeline outputs (reports, signatures, per-sample activities)
+outputs/
+
+# Research data must never be committed: PCAWG matrices, sample sheets and HRD
+# calls are per-sample, access-controlled data. Point the pipeline at them instead.
+*.tsv
+*.csv
+*.txt
+!requirements.txt
+*.npz
+*.maf
+
+# Flyte local config
+.flyte/
+config.yaml
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
