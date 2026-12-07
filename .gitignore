@@ -25,3 +25,7 @@ config.yaml
 .vscode/
 .idea/
 .DS_Store
+
+# Vercel
+.vercel/
+.env*

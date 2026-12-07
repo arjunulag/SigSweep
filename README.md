@@ -5,6 +5,8 @@ De novo mutational signature extraction across four mutation types at once
 into small cached jobs so a full rank sweep runs in parallel and re-runs in
 seconds.
 
+**Example report (synthetic data):** https://sigsweep.vercel.app
+
 ![Example report](docs/report.png)
 
 ## Why I built this
@@ -130,7 +132,8 @@ pytest                          # 30 tests, including full pipeline runs
 ```
 
 Each run saves `report.html`, `signatures.tsv` and `activities.tsv` to
-`outputs/<run>/`.
+`outputs/<run>/`. `python scripts/build_site.py` rebuilds the example page in
+`site/` from the synthetic run.
 
 **On your own data:**
 
